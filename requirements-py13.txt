@@ -1,0 +1,36 @@
+# # Requirements tuned for Python 3.13.2 (Windows)
+# # - Use this file when your Python interpreter is 3.13.2
+# # - Where packages don't have wheels for 3.13 on Windows, see notes below
+
+# langchain>=0.0.284,<1.0.0
+# python-dotenv>=1.0.0,<2.0.0
+# streamlit>=1.22.0,<2.0.0
+# unstructured>=0.9.2,<1.0.0
+# # Use a tiktoken version that ships prebuilt wheels for CPython 3.13 to avoid
+# # building from source (which requires a Rust toolchain). 0.8.0+ have cp313
+# # wheels; 0.12.0 is a safe recent choice.
+# tiktoken>=0.12.0,<0.13.0
+# # faiss-cpu: Windows wheels may not be available for Python 3.13
+# # If you're on Windows, prefer installing faiss via conda/mamba or skip it.
+# # faiss-cpu==1.7.4
+# python-magic-bin>=0.4.14
+# openai>=0.28.0,<0.30.0
+# langchain-community
+
+# # Optional/test/dev tools
+# pytest>=7.0.0
+# sentence-transformers
+
+# # Notes:
+# # - If installing on Linux/macOS with system libmagic, you can use `python-magic`.
+# # - If `faiss-cpu` is required, create an Anaconda/Miniforge environment with Python 3.13
+# #   and install faiss from conda-forge: `conda install -c conda-forge faiss-cpu`.
+# # - On Windows, consider using WSL2 + Linux conda-forge for faiss support.
+streamlit
+torch
+sentence-transformers
+langchain
+langchain-community
+openai
+unstructured
+tiktoken
